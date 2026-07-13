@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>ClassSync AI Dashboard</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<h1>🎓 ClassSync AI Dashboard</h1>
+<p style="text-align:center;">Smart Classroom & Timetable System</p>
+
+<div class="container">
+
+    <div class="card">
+        <h3>👨‍🏫 Faculty</h3>
+        <p>Manage teachers & subjects</p>
+        <a href="/faculty"><button>Open</button></a>
+    </div>
+
+    <div class="card">
+        <h3>🏫 Classroom</h3>
+        <p>Allocate classrooms</p>
+        <a href="/classroom"><button>Open</button></a>
+    </div>
+
+    <div class="card">
+        <h3>📅 Timetable</h3>
+        <p>Generate schedule</p>
+        <a href="/timetable"><button>Open</button></a>
+    </div>
+
+    <div class="card">
+        <h3>📝 Attendance</h3>
+        <p>Track students</p>
+        <a href="/attendance"><button>Open</button></a>
+    </div>
+
+    <div class="card">
+        <h3>🔔 Notifications</h3>
+        <p>Send alerts</p>
+        <a href="/notification"><button>Open</button></a>
+    </div>
+
+</div>
+
+<br>
+
+<div style="text-align:center;">
+    <a href="/"><button>Logout</button></a>
+</div>
+
+</body>
+</html>

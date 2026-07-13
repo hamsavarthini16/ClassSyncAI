@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attendance Management</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<h1>📝 Attendance Management</h1>
+
+<div class="container">
+
+<form>
+
+    <input type="text" placeholder="Student Name">
+    <br><br>
+
+    <input type="text" placeholder="Roll Number">
+    <br><br>
+
+    <input type="text" placeholder="Department">
+    <br><br>
+
+    <select>
+        <option>Present</option>
+        <option>Absent</option>
+    </select>
+
+    <br><br>
+
+    <button type="submit">Mark Attendance</button>
+
+</form>
+
+</div>
+
+<br>
+
+<table>
+
+    <tr>
+        <th>Name</th>
+        <th>Roll No</th>
+        <th>Status</th>
+    </tr>
+
+    <tr>
+        <td>Arun</td>
+        <td>101</td>
+        <td>Present</td>
+    </tr>
+
+    <tr>
+        <td>Priya</td>
+        <td>102</td>
+        <td>Absent</td>
+    </tr>
+
+</table>
+
+<br>
+
+<div style="text-align:center;">
+    <a href="/dashboard"><button>Back</button></a>
+</div>
+
+</body>
+</html>

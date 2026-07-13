@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Timetable Scheduler</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<h1>📅 Timetable Scheduler</h1>
+
+<p style="text-align:center;">Generate weekly class timetable</p>
+
+<!-- FORM -->
+<form>
+
+    <input type="text" placeholder="Department" required>
+    <br><br>
+
+    <input type="text" placeholder="Semester" required>
+    <br><br>
+
+    <input type="text" placeholder="Subject" required>
+    <br><br>
+
+    <input type="text" placeholder="Time Slot" required>
+    <br><br>
+
+    <button type="submit">Generate</button>
+
+</form>
+
+<br><br>
+
+<!-- TABLE -->
+<table>
+
+    <tr>
+        <th>Day</th>
+        <th>Subject</th>
+        <th>Time</th>
+    </tr>
+
+    <tr>
+        <td>Monday</td>
+        <td>Python</td>
+        <td>9:00 - 10:00</td>
+    </tr>
+
+    <tr>
+        <td>Tuesday</td>
+        <td>DBMS</td>
+        <td>10:00 - 11:00</td>
+    </tr>
+
+</table>
+
+<br>
+
+<div style="text-align:center;">
+    <a href="/dashboard"><button>Back to Dashboard</button></a>
+</div>
+
+</body>
+</html>

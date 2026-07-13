@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Classroom Allocation</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<h1>🏫 Classroom Allocation</h1>
+
+<p style="text-align:center;">Assign classrooms for departments</p>
+
+<!-- FORM -->
+<form>
+
+    <input type="text" placeholder="Room Number" required>
+    <br><br>
+
+    <input type="text" placeholder="Department" required>
+    <br><br>
+
+    <input type="text" placeholder="Capacity" required>
+    <br><br>
+
+    <button type="submit">Allocate</button>
+
+</form>
+
+<br><br>
+
+<!-- TABLE -->
+<table>
+
+    <tr>
+        <th>Room</th>
+        <th>Department</th>
+        <th>Capacity</th>
+    </tr>
+
+    <tr>
+        <td>101</td>
+        <td>CSE</td>
+        <td>60</td>
+    </tr>
+
+    <tr>
+        <td>102</td>
+        <td>ECE</td>
+        <td>55</td>
+    </tr>
+
+</table>
+
+<br>
+
+<div style="text-align:center;">
+    <a href="/dashboard"><button>Back to Dashboard</button></a>
+</div>
+
+</body>
+</html>
